@@ -32,4 +32,4 @@ Analysis is run against a pre-populated SQLite database with two tables:
 * [`Mineblocks KPI Analytics Contest.pdf`](Mineblocks%20KPI%20Analytics%20Contest.pdf) — Full presentation deck with executive summary, KPI table, visualizations, and recommendations.
 
 ## Recommended Next Step
-Focus on **first-purchase conversion** by auditing peak order days (Oct 10 and Nov 8) against high-DAU, lower-order days (such as Aug 9) to turn steady traffic into more repeat buyers[cite: 13].
+Focus on **first-purchase conversion** by auditing peak order days (Oct 10 and Nov 8) against high-DAU, lower-order days (such as Aug 9) to turn steady traffic into more repeat buyers.
